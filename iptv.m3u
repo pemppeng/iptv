@@ -1,0 +1,25 @@
+#EXTM3U
+
+# USA
+#EXTINF:-1,CBS News
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/3b7c8c1d9b6c4a7c8c3c8f8d1a0c7f0f/master.m3u8
+#EXTINF:-1,ABC News Live
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews/master.m3u8
+#EXTINF:-1,NBC News NOW
+https://nbcnews-streams.akamaized.net/hls/live/2023561/nbcnews/master.m3u8
+#EXTINF:-1,Bloomberg TV
+https://bloomberg-bloomberg-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+# FRANCE
+#EXTINF:-1,France 24 EN
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1,France 24 FR
+https://live.france24.com/hls/live/2037222/F24_FR_HI_HLS/master_5000.m3u8
+#EXTINF:-1,Arte
+https://artelive.akamaized.net/hls/live/2031003/artelive_fr/master.m3u8
+
+# INTERNATIONAL
+#EXTINF:-1,DW News
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+#EXTINF:-1,Al Jazeera
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
